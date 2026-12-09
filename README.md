@@ -72,17 +72,20 @@ Gingr is pet-care business management software for dog daycare, boarding, traini
 
 Everything profiled for Gingr is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gingr/](https://apis.io/providers/gingr/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (12)
 
 - [Gingr Invoices API](https://apis.io/apis/gingr/gingr-invoices-api/) — Invoices and charges.
-- [Gingr Owners API](https://apis.io/apis/gingr/gingr-owners-api/) — Owner/client ("parent") records.
 - [Gingr Payments API](https://apis.io/apis/gingr/gingr-payments-api/) — Charging and refunding cards on file, invoices, and deposits.
 - [Gingr Pets API](https://apis.io/apis/gingr/gingr-pets-api/) — Pet profiles belonging to an owner.
-- [Gingr Report Cards API](https://apis.io/apis/gingr/gingr-report-cards-api/) — Daily activity report cards generated for a pet's stay.
-- [Gingr Reservations API](https://apis.io/apis/gingr/gingr-reservations-api/) — Bookings/reservations for daycare, boarding, training, and grooming.
-- [Gingr Services API](https://apis.io/apis/gingr/gingr-services-api/) — Service catalog and facility configuration.
-- [Gingr Vaccinations API](https://apis.io/apis/gingr/gingr-vaccinations-api/) — Pet immunization/vaccination records.
-- [Gingr Waitlist API](https://apis.io/apis/gingr/gingr-waitlist-api/) — Managing bookings that are on the facility waitlist.
+- [Gingr Booking Type Rates API](https://apis.io/apis/gingr/gingr-booking-type-rates-api/) — Booking Type Rates
+- [Gingr Bookings API](https://apis.io/apis/gingr/gingr-bookings-api/) — The **Bookings** group is the core of the Gingr API. A **Booking** (also called a Reservation internally) represents a scheduled service for one or more…
+- [Gingr Card On File API](https://apis.io/apis/gingr/gingr-card-on-file-api/) — The **Card On File** group manages saved payment methods for a parent. Gingr stores tokenized card details through its payment gateway integration — raw…
+- [Gingr Config API](https://apis.io/apis/gingr/gingr-config-api/) — The **Config** group exposes read and write endpoints for all organization-level configuration data in Gingr. This includes the lookup tables and settings…
+- [Gingr Group Classes API](https://apis.io/apis/gingr/gingr-group-classes-api/) — The **Group Classes** group manages enrollment in structured group training and activity sessions. Unlike individual bookings, group classes have a fixed…
+- [Gingr Parents API](https://apis.io/apis/gingr/gingr-parents-api/) — The **Parents** group covers everything related to the pet owner — referred to as a **Parent** in Gingr. A Parent is the primary account holder who owns one…
+- [Gingr Payment API](https://apis.io/apis/gingr/gingr-payment-api/) — Payment
+- [Gingr Precheck API](https://apis.io/apis/gingr/gingr-precheck-api/) — The **Precheck** group handles the digital pre-check-in process for bookings. A pre-check collects animal care instructions — feeding, medications,…
+- [Gingr Upload API](https://apis.io/apis/gingr/gingr-upload-api/) — The **Upload** group provides endpoints for attaching files to parent and pet records. Supported file types include images (profile photos) and documents…
 
 ### Published properties
 
@@ -108,6 +111,12 @@ Postman and Open Collection request collections.
 - [Gingr Partner Invoices Services API](https://apis.io/collections/gingr/open-gingr-services-api/)
 - [Gingr Partner Invoices Vaccinations API](https://apis.io/collections/gingr/open-gingr-vaccinations-api/)
 - [Gingr Partner Invoices Waitlist API](https://apis.io/collections/gingr/open-gingr-waitlist-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Gingr API Rules](https://apis.io/rules/gingr/gingr-rules/)
 
 #### Security (2)
 
@@ -140,22 +149,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.gingrapp.com)
 - [Documentation](https://support.gingrapp.com/hc/en-us)
+- [Pricing](https://www.gingrapp.com/pricing)
 - [Blog](https://www.gingrapp.com/blog)
+- [Terms of service](https://www.gingrapp.com/legal/tos)
+- [Privacy policy](https://www.gingrapp.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 24.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 48.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 55.5 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 31.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,8 +177,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -178,8 +190,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.7** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gingr/](https://apis.io/providers/gingr/).
 
